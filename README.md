@@ -17,13 +17,14 @@ Boots from a USB stick, no installation, no OS.
 - SPD: read/dump all modules (DDR3/DDR4/DDR5) over SMBus
 - SPI BIOS: дамп и восстановление прошивки (Intel PCH / AMD FCH)
 - SPI BIOS: dump and restore of the firmware (Intel PCH / AMD FCH)
-- GPU vBIOS дамп / GPU vBIOS dump
+- PCI ROM: дамп Option ROM и config space любого PCI-устройства (GPU vBIOS, сетевые карты)
+- PCI ROM: option ROM and config space dump of any PCI device (GPU vBIOS, network cards)
 - Телеметрия: RAPL, температура, MCA/ECC, NVRAM-история прогонов
 - Telemetry: RAPL, temperature, MCA/ECC, NVRAM run history
 
 ## Установка / Installation
-Запишите `dist/uefi-kit-lab.iso` через Rufus (GPT, UEFI), загрузитесь с флешки.
-Write `dist/uefi-kit-lab.iso` with Rufus (GPT, UEFI) and boot from the stick.
+Запишите `uefi-kit-lab.iso` из релиза через Rufus (GPT, UEFI), загрузитесь с флешки.
+Write `uefi-kit-lab.iso` from the release with Rufus (GPT, UEFI) and boot from the stick.
 Подробное описание — info.html внутри дистрибутива.
 Full description — see info.html inside the distribution.
 

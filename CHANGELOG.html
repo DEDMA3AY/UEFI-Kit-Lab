@@ -17,6 +17,420 @@ header p{margin:0;opacity:.92;font-size:14.5px}
 <header><h1>UEFI Kit Lab — CHANGELOG</h1>
 <p>История версий: основные изменения, начиная с v2.52. / Version history: key changes, from v2.52 on. RU and EN per entry.</p></header>
 <div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.71</span>
+  <div class="ru">soak UAF free-order fix + coverage/dead refinements</div>
+  <div class="en">soak UAF free-order fix + coverage/dead refinements</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.70</span>
+  <div class="ru">AVX-only soak kernels run BSP-only when global AVX off (no phantom coverage hole)</div>
+  <div class="en">AVX-only soak kernels run BSP-only when global AVX off (no phantom coverage hole)</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.69</span>
+  <div class="ru">ack gate: publish-only gating + skip abandoned residents</div>
+  <div class="en">ack gate: publish-only gating + skip abandoned residents</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.68</span>
+  <div class="ru">soak ack-gated free + coverage accounting</div>
+  <div class="en">soak ack-gated free + coverage accounting</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.67</span>
+  <div class="ru">Soak routed through resident trampoline (heap SOAK_WORK, compact slots)</div>
+  <div class="en">Soak routed through resident trampoline (heap SOAK_WORK, compact slots)</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.66</span>
+  <div class="ru">entry-sync timeout abandons core (seq unbounded-wait edge closed)</div>
+  <div class="en">entry-sync timeout abandons core (seq unbounded-wait edge closed)</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.65</span>
+  <div class="ru">trampoline entry handshake fixed (sentinel ack) + ChunkHole/phase resets</div>
+  <div class="en">trampoline entry handshake fixed (sentinel ack) + ChunkHole/phase resets</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.64</span>
+  <div class="ru">persistent AP trampoline: launch once per run, mailbox dispatch (no per-test re-wake)</div>
+  <div class="en">persistent AP trampoline: launch once per run, mailbox dispatch (no per-test re-wake)</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.63</span>
+  <div class="ru">strike counter volatile + InList-exit reset</div>
+  <div class="en">strike counter volatile + InList-exit reset</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.62</span>
+  <div class="ru">AP strike counter resets on successful AP completion</div>
+  <div class="en">AP strike counter resets on successful AP completion</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.61</span>
+  <div class="ru">AP dead-mask refined (phase==0 or 2 strikes) + entrySeq wake discriminator</div>
+  <div class="en">AP dead-mask refined (phase==0 or 2 strikes) + entrySeq wake discriminator</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.60</span>
+  <div class="ru">wedged AP disabled for rest of boot after first drain expiry (bench-proven wake failure)</div>
+  <div class="en">wedged AP disabled for rest of boot after first drain expiry (bench-proven wake failure)</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.59</span>
+  <div class="ru">AP-hang diagnostic markers (phase/lastIdx logged at drain expiry)</div>
+  <div class="en">AP-hang diagnostic markers (phase/lastIdx logged at drain expiry)</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.58</span>
+  <div class="ru">AP hang root cause: per-kernel AVX gate in SmpApProc (was blanket sit-out)</div>
+  <div class="en">AP hang root cause: per-kernel AVX gate in SmpApProc (was blanket sit-out)</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.57</span>
+  <div class="ru">phantom band removed (bench: no phantom strokes) + results double-press fixed</div>
+  <div class="en">phantom band removed (bench: no phantom strokes) + results double-press fixed</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.56</span>
+  <div class="ru">drain-expiry no longer aborts the battery (K-A03 regression revert)</div>
+  <div class="en">drain-expiry no longer aborts the battery (K-A03 regression revert)</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.55</span>
+  <div class="ru">phantom band residuals closed: flush consumes one-shot, every ESC stroke logged</div>
+  <div class="en">phantom band residuals closed: flush consumes one-shot, every ESC stroke logged</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.54</span>
+  <div class="ru">phantom ESC: boot-relative one-shot band</div>
+  <div class="en">phantom ESC: boot-relative one-shot band</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.53</span>
+  <div class="ru">phantom-ESC guard removed (single ESC aborts again)</div>
+  <div class="en">phantom-ESC guard removed (single ESC aborts again)</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.52</span>
+  <div class="ru">EscPressed BSP-only invariant documented</div>
+  <div class="en">EscPressed BSP-only invariant documented</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.51</span>
+  <div class="ru">phantom-ESC guard moved to hot-path EscPressed</div>
+  <div class="en">phantom-ESC guard moved to hot-path EscPressed</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.50</span>
+  <div class="ru">phantom ESC guard: first ESC per run ignored, second aborts (bench find)</div>
+  <div class="en">phantom ESC guard: first ESC per run ignored, second aborts (bench find)</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.49</span>
+  <div class="ru">stale ESC keystroke no longer re-aborts the next run (bench find)</div>
+  <div class="en">stale ESC keystroke no longer re-aborts the next run (bench find)</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.48</span>
+  <div class="ru">screen dump moved F1 -&gt; F10 (F1 is traditionally Help)</div>
+  <div class="en">screen dump moved F1 -&gt; F10 (F1 is traditionally Help)</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.47</span>
+  <div class="ru">audit batch 16: K-A11 seq start-failure bound, U-A02 key zeroing, K-A10 mfences</div>
+  <div class="en">audit batch 16: K-A11 seq start-failure bound, U-A02 key zeroing, K-A10 mfences</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.46</span>
+  <div class="ru">C-A01 completion: legacy results block gated</div>
+  <div class="en">C-A01 completion: legacy results block gated</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.45</span>
+  <div class="ru">audit batch 15: C-A01 honest verdict, K-A12 zero chunks, P-A04 SMCA IPID</div>
+  <div class="en">audit batch 15: C-A01 honest verdict, K-A12 zero chunks, P-A04 SMCA IPID</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.44</span>
+  <div class="ru">SPD-A17 completion: SB800-probe PCI-base fallback</div>
+  <div class="en">SPD-A17 completion: SB800-probe PCI-base fallback</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.43</span>
+  <div class="ru">AMD 970 batch: P-A11 CPUID.4 cache-type gate, SPD-A17 ASF discovery defer</div>
+  <div class="en">AMD 970 batch: P-A11 CPUID.4 cache-type gate, SPD-A17 ASF discovery defer</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-15</span>
+  <span class="tag">v3.23.42</span>
+  <div class="ru">K-A03 completion: AP-local generation snapshot (shared gSmp overwrite)</div>
+  <div class="en">K-A03 completion: AP-local generation snapshot (shared gSmp overwrite)</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-14</span>
+  <span class="tag">v3.23.41</span>
+  <div class="ru">audit batch 14: K-A03 zombie generations, C-A10/MAP-02 PhysSlot, SPD-A09 manufacturer binding</div>
+  <div class="en">audit batch 14: K-A03 zombie generations, C-A10/MAP-02 PhysSlot, SPD-A09 manufacturer binding</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-14</span>
+  <span class="tag">v3.23.40</span>
+  <div class="ru">address-echo detection log-only</div>
+  <div class="en">address-echo detection log-only</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-14</span>
+  <span class="tag">v3.23.39</span>
+  <div class="ru">probes removed; SB950 addressed FIFO latched unsupported on address echo</div>
+  <div class="en">probes removed; SB950 addressed FIFO latched unsupported on address echo</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-14</span>
+  <span class="tag">v3.23.38</span>
+  <div class="ru">probes E-H: Cntrl0 bit23 (HostAccessRomEn) byte-write test</div>
+  <div class="en">probes E-H: Cntrl0 bit23 (HostAccessRomEn) byte-write test</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-14</span>
+  <span class="tag">v3.23.37</span>
+  <div class="ru">probe D (DWORD EXEC) + trigger readback in FIFO diagnostics</div>
+  <div class="en">probe D (DWORD EXEC) + trigger readback in FIFO diagnostics</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-14</span>
+  <span class="tag">v3.23.36</span>
+  <div class="ru">FIFO diagnostic probes A/B/C (W&gt;0 transactions never execute on SB950)</div>
+  <div class="en">FIFO diagnostic probes A/B/C (W&gt;0 transactions never execute on SB950)</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-14</span>
+  <span class="tag">v3.23.35</span>
+  <div class="ru">FIFO transaction total capped at ring size (SB950 never executed W+R&gt;8)</div>
+  <div class="en">FIFO transaction total capped at ring size (SB950 never executed W+R&gt;8)</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-14</span>
+  <span class="tag">v3.23.34</span>
+  <div class="ru">FIFOCHK diagnostics routed to fifo_diag.txt (visible from SPI menu flows)</div>
+  <div class="en">FIFOCHK diagnostics routed to fifo_diag.txt (visible from SPI menu flows)</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-14</span>
+  <span class="tag">v3.23.33</span>
+  <div class="ru">FIFO pointer diagnostics on first addressed read + F1 dump at SPI dump wait</div>
+  <div class="en">FIFO pointer diagnostics on first addressed read + F1 dump at SPI dump wait</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-14</span>
+  <span class="tag">v3.23.32</span>
+  <div class="ru">AMD FIFO read fix: Fast Read off + FIFO pointer compares (SB950 dump returns real data)</div>
+  <div class="en">AMD FIFO read fix: Fast Read off + FIFO pointer compares (SB950 dump returns real data)</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-14</span>
+  <span class="tag">v3.23.31</span>
+  <div class="ru">FIFO unlock verdict by RestrictedCmd readback + F1 dump in restore waits</div>
+  <div class="en">FIFO unlock verdict by RestrictedCmd readback + F1 dump in restore waits</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-14</span>
+  <span class="tag">v3.23.30</span>
+  <div class="ru">AMD FIFO unlock: RestrictedCmd no longer blocks WREN (SB950 restore actually writes)</div>
+  <div class="en">AMD FIFO unlock: RestrictedCmd no longer blocks WREN (SB950 restore actually writes)</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-14</span>
+  <span class="tag">v3.23.29</span>
+  <div class="ru">AMD FIFO restore speed: WEL once per burst, tighter FIFO/WIP polls</div>
+  <div class="en">AMD FIFO restore speed: WEL once per burst, tighter FIFO/WIP polls</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-14</span>
+  <span class="tag">v3.23.28</span>
+  <div class="ru">F1 screen-dump freeze fix (AMD SB950 / AM3+)</div>
+  <div class="en">F1 screen-dump freeze fix (AMD SB950 / AM3+)</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-13</span>
+  <span class="tag">v3.23.27</span>
+  <div class="ru">Audit batch 13: BitFade chunk-leak guard, soak blacklist wait, DMA 4GB clip</div>
+  <div class="en">Audit batch 13: BitFade chunk-leak guard, soak blacklist wait, DMA 4GB clip</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-13</span>
+  <span class="tag">v3.23.26</span>
+  <div class="ru">Audit batch 12: AMD FIFO write gate+page clamp, &gt;16MB alias guards, MP WaitEvent UAF</div>
+  <div class="en">Audit batch 12: AMD FIFO write gate+page clamp, &gt;16MB alias guards, MP WaitEvent UAF</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-13</span>
+  <span class="tag">v3.23.25</span>
+  <div class="ru">Audit batch 11: S-A08 dump truncation family, C-A14 summary chunking, SPD-A27 torn temp read</div>
+  <div class="en">Audit batch 11: S-A08 dump truncation family, C-A14 summary chunking, SPD-A27 torn temp read</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-13</span>
+  <span class="tag">v3.23.24</span>
+  <div class="ru">Audit batch 10: flaky/dup map gating, log seek guard, ECC flag gate</div>
+  <div class="en">Audit batch 10: flaky/dup map gating, log seek guard, ECC flag gate</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-13</span>
+  <span class="tag">v3.23.23</span>
+  <div class="ru">Audit batch 9: BlockMove bail phantom, SPD-A11 width units, GPU ROM clamp</div>
+  <div class="en">Audit batch 9: BlockMove bail phantom, SPD-A11 width units, GPU ROM clamp</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-12</span>
+  <span class="tag">v3.23.22</span>
+  <div class="ru">Audit batch 8: SPD-test abort verdict, DDR3 SPD-A14 remainder, march bail polls</div>
+  <div class="en">Audit batch 8: SPD-test abort verdict, DDR3 SPD-A14 remainder, march bail polls</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-11</span>
+  <span class="tag">v3.23.21</span>
+  <div class="ru">Audit batch 7: RamType remainder, storm window step, StrideBW label</div>
+  <div class="en">Audit batch 7: RamType remainder, storm window step, StrideBW label</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-11</span>
+  <span class="tag">v3.23.20</span>
+  <div class="ru">SPD-A18: DDR5/DDR4 SMBus probe hardening</div>
+  <div class="en">SPD-A18: DDR5/DDR4 SMBus probe hardening</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-11</span>
+  <span class="tag">v3.23.19</span>
+  <div class="ru">Audit batch 6: LeakedChunks reset, DDR3 FTB decode, asymmetric DDR5 capacity</div>
+  <div class="en">Audit batch 6: LeakedChunks reset, DDR3 FTB decode, asymmetric DDR5 capacity</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-11</span>
+  <span class="tag">v3.23.18</span>
+  <div class="ru">Audit batch 5: temp-stat reset, Type 17 length guards, DIMM map slot label</div>
+  <div class="en">Audit batch 5: temp-stat reset, Type 17 length guards, DIMM map slot label</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-10</span>
+  <span class="tag">v3.23.17</span>
+  <div class="ru">Audit batch 4: report truncate, spi_report length, per-run counter reset</div>
+  <div class="en">Audit batch 4: report truncate, spi_report length, per-run counter reset</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-10</span>
+  <span class="tag">v3.23.16</span>
+  <div class="ru">C-A15 completion: 1-based chip numbers in results window, report and diagnosis</div>
+  <div class="en">C-A15 completion: 1-based chip numbers in results window, report and diagnosis</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-10</span>
+  <span class="tag">v3.23.15</span>
+  <div class="ru">PCIR offsets, DDR4 manufacturer fallback, 1-based chip numbers in UI</div>
+  <div class="en">PCIR offsets, DDR4 manufacturer fallback, 1-based chip numbers in UI</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-10</span>
+  <span class="tag">v3.23.14</span>
+  <div class="ru">Audit batch 3: SMBIOS size units, XMP fine tCK, DDR5 module tags</div>
+  <div class="en">Audit batch 3: SMBIOS size units, XMP fine tCK, DDR5 module tags</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-10</span>
+  <span class="tag">v3.23.13</span>
+  <div class="ru">SPD-A10 deep fix: DQ bit 5, CB byte shift, rank-map reserved guard</div>
+  <div class="en">SPD-A10 deep fix: DQ bit 5, CB byte shift, rank-map reserved guard</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-10</span>
+  <span class="tag">v3.23.12</span>
+  <div class="ru">Audit batch 2: SPD part number, serial offsets, DQ reserved guard</div>
+  <div class="en">Audit batch 2: SPD part number, serial offsets, DQ reserved guard</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-10</span>
+  <span class="tag">v3.23.11</span>
+  <div class="ru">F1 screenshot: GOP BMP next to the text dump</div>
+  <div class="en">F1 screenshot: GOP BMP next to the text dump</div>
+</div>
+<div class="v">
+  <span class="date">2026-12-10</span>
+  <span class="tag">v3.23.10</span>
+  <div class="ru">Audit fixes batch 1: box underflow, print buffer</div>
+  <div class="en">Audit fixes batch 1: box underflow, print buffer</div>
+</div>
+<div class="v">
+  <span class="date">2026-11-17</span>
+  <span class="tag">v3.23.9</span>
+  <div class="ru">DDR5: частота SPD и AMD UMC</div>
+  <div class="en">DDR5: SPD frequency and AMD UMC</div>
+</div>
+<div class="v">
+  <span class="date">2026-11-17</span>
+  <span class="tag">v3.23.8</span>
+  <div class="ru">DDR5: тип памяти, фантомные слоты и CRC</div>
+  <div class="en">DDR5: memory type, phantom slots and CRC</div>
+</div>
+<div class="v">
+  <span class="date">2026-11-12</span>
+  <span class="tag">v3.23.7</span>
+  <div class="ru">Fix: белая полоса заголовка на втором ряду</div>
+  <div class="en">Fix: white header bar on the second row</div>
+</div>
+<div class="v">
+  <span class="date">2026-11-11</span>
+  <span class="tag">v3.23.6</span>
+  <div class="ru">PciDump: отдельный лог `pci_rom.txt`</div>
+  <div class="en">PciDump: dedicated pci_rom.txt log</div>
+</div>
+<div class="v">
+  <span class="date">2026-11-11</span>
+  <span class="tag">v3.23.5</span>
+  <div class="ru">PciDump: журнал в memtest.log</div>
+  <div class="en">PciDump: logging to memtest.log</div>
+</div>
+<div class="v">
+  <span class="date">2026-11-11</span>
+  <span class="tag">v3.23.4</span>
+  <div class="ru">PciDump: проба ROM BAR при base=0</div>
+  <div class="en">PciDump: ROM BAR probe when base=0</div>
+</div>
+<div class="v">
+  <span class="date">2026-11-10</span>
+  <span class="tag">v3.23.3</span>
+  <div class="ru">Dump PCI ROMs: option ROM + config space любого PCI-устройства</div>
+  <div class="en">Dump PCI ROMs: option ROM + config space of any PCI device</div>
+</div>
+<div class="v">
   <span class="date">2026-11-08</span>
   <span class="tag">v3.23.2</span>
   <div class="ru">fix UI: теги [Slot]/[CS]/[Chip] больше не затирают hex-значения в строке ошибки</div>
@@ -120,63 +534,53 @@ header p{margin:0;opacity:.92;font-size:14.5px}
 </div>
 <div class="v">
   <span class="date">2026-09-17</span>
-  <span class="tag">v3.09</span>
+  <span class="tag">v3.9</span>
   <div class="ru">двухканальная раскладка: привязка каналов по MAD, честный учёт &#171;обеих планок&#187; при интерливе</div>
-  <div class="en">Dual-channel: channels bound by MAD size; honest two-DIMM counts inside the interleave zone</div>
 </div>
 <div class="v">
   <span class="date">2026-09-17</span>
-  <span class="tag">v3.08</span>
+  <span class="tag">v3.8</span>
   <div class="ru">метод референса (MAD_DIMM, а не Type 20) + лог привязки &#171;ранг → планка&#187;</div>
-  <div class="en">Reference method (MAD_DIMM, not SMBIOS Type 20) + rank-to-DIMM binding log</div>
 </div>
 <div class="v">
   <span class="date">2026-09-17</span>
-  <span class="tag">v3.07</span>
+  <span class="tag">v3.7</span>
   <div class="ru">ранг привязывается к планке ПО РАЗМЕРУ (MAD_DIMM), а не по позиции слота</div>
-  <div class="en">Rank-to-DIMM binding by MAD_DIMM size (MRC CS order is not the slot order)</div>
 </div>
 <div class="v">
   <span class="date">2026-09-17</span>
-  <span class="tag">v3.06</span>
+  <span class="tag">v3.6</span>
   <div class="ru">fix атрибуции для интерлива 2 планок на одном канале (бит ранга = первый бит строки)</div>
-  <div class="en">2-DIMM attribution: rank bit = first row bit, address decode verified on hardware</div>
 </div>
 <div class="v">
   <span class="date">2026-09-17</span>
-  <span class="tag">v3.05</span>
+  <span class="tag">v3.5</span>
   <div class="ru">fix атрибуции ошибок при нескольких планках (интерлит на одном канале)</div>
-  <div class="en">2-DIMM attribution: DRAMA probe for multi-DIMM + physical-to-logical slot index</div>
 </div>
 <div class="v">
   <span class="date">2026-09-17</span>
-  <span class="tag">v3.04</span>
+  <span class="tag">v3.4</span>
   <div class="ru">fix отображения битого чипа (DDR4 SPD width/ranks) + удаление тестовых проб</div>
-  <div class="en">Wrong chip fix: DDR4 SPD width/ranks were read from byte 12; diagnostic probes removed</div>
 </div>
 <div class="v">
   <span class="date">2026-09-17</span>
-  <span class="tag">v3.03</span>
+  <span class="tag">v3.3</span>
   <div class="ru">КОРНЕВАЯ ПРИЧИНА зависания на битой планке: неинициализированный `gDiagCacheLock`</div>
-  <div class="en">Test 3/4 hang root cause: gDiagCacheLock was never initialized (uninit spinlock)</div>
 </div>
 <div class="v">
   <span class="date">2026-09-17</span>
-  <span class="tag">v3.02</span>
+  <span class="tag">v3.2</span>
   <div class="ru">DIAGNOSTIC BUILD #7: счётчик вызовов + метки внутри DQ-диагностики</div>
-  <div class="en">Diagnostic build #7: fault marker + DQ diagnostics finish</div>
 </div>
 <div class="v">
   <span class="date">2026-09-17</span>
-  <span class="tag">v3.01</span>
+  <span class="tag">v3.1</span>
   <div class="ru">DIAGNOSTIC BUILD #6: экранные метки входа/выхода ядра (E1..E5 + K6..K8)</div>
-  <div class="en">Diagnostic build #6: read/write bit tests off (E1..E5 + K6..K8)</div>
 </div>
 <div class="v">
   <span class="date">2026-09-17</span>
-  <span class="tag">v3.00</span>
+  <span class="tag">v3.0</span>
   <div class="ru">DIAGNOSTIC BUILD #5: экранный трейс пути ошибки (4 контрольные точки)</div>
-  <div class="en">Diagnostic build #5: on-screen error stage counters (4 progress levels)</div>
 </div>
 <div class="v">
   <span class="date">2026-09-17</span>
